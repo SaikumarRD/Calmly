@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Calmly</string>
+    <string name="widget_countdown_label">Calmly · Countdown</string>
+    <string name="widget_countdown_description">Tiny card showing your next exam countdown.</string>
+    <string name="widget_today_label">Calmly · Today &amp; Focus</string>
+    <string name="widget_today_description">Today\'s 2 calm tasks with quick check-off and Focus button.</string>
+</resources>

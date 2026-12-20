@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calm layered pebble/spark emblem -->
+    <path
+        android:fillColor="#7B61FF"
+        android:pathData="M54,28c14.4,0 26,11.6 26,26s-11.6,26 -26,26s-26,-11.6 -26,-26s11.6,-26 26,-26z" />
+    <path
+        android:fillColor="#F4F1FF"
+        android:pathData="M45,54c0,-6.6 5.4,-12 12,-12c1.2,0 2.4,0.2 3.5,0.5c-5.4,1.5 -9.5,6.4 -9.5,12.3c0,5.2 3.2,9.7 7.8,11.6c-0.6,0.1 -1.2,0.1 -1.8,0.1c-6.6,0 -12,-5.4 -12,-12.5z" />
+    <path
+        android:fillColor="#9DE2C8"
+        android:pathData="M62,43m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+</vector>
